@@ -6,5 +6,6 @@
   "ru": "Версия 2.1.0\n— «Загрузки» теперь со всеми статусами (Pending Outbound / Shipped / Received / Cancelled); фильтр «Активные/Все/Закрытые» — по умолчанию вид прежний\n— Автообновление данных: фоновый сбор активной вкладки раз в 2 часа; если вы работаете — приложение спросит «Показать?», если отошли — обновит само\n— Статусы и времена машин всегда свежие (кеш больше не показывает устаревший статус)\n— Полный перевод интерфейса при смене языка (RU/EN/PL)\n— Исправления стабильности",
   "en": "Version 2.1.0\n— Loads now include all statuses (Pending Outbound / Shipped / Received / Cancelled); Active/All/Closed filter — default view unchanged\n— Data auto-refresh: background collect of the active tab every 2 hours; if you are working it asks 'Show?', if idle it refreshes itself\n— Truck statuses and times are always fresh (cache no longer shows a stale status)\n— Full UI translation on language switch (RU/EN/PL)\n— Stability fixes",
   "pl": "Wersja 2.1.0\n— Załadunki ze wszystkimi statusami (Pending Outbound / Shipped / Received / Cancelled); filtr Aktywne/Wszystkie/Zamknięte — widok domyślny bez zmian\n— Auto-odświeżanie danych: pobieranie w tle co 2 godziny; gdy pracujesz — pyta «Pokazać?», gdy nie ma cię — odświeża samo\n— Statusy i czasy aut zawsze świeże (pamięć nie pokazuje już starego statusu)\n— Pełne tłumaczenie interfejsu przy zmianie języka (RU/EN/PL)\n— Poprawki stabilności"
- }
+ },
+ "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.1.0/IB_Setup_2_1_0.exe"
 }
