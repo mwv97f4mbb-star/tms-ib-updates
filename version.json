@@ -1,11 +1,10 @@
 {
- "version": "2.1.1",
- "file": "IB_Setup_2_1_1.exe",
- "sha256": "a3a78f299b16ca901f43ea33ae48b591d5db39fd5e52afa2dc8f4c863f7a42f3",
+ "version": "2.2.0",
+ "file": "IB_Setup_2_2_0.exe",
+ "sha256": "304bdc0d2b9ab00e97dd1869067624e280014e1c9cc0e1de4c74ccb793ac9e4c",
  "changelog": {
-  "ru": "Версия 2.1.1\n— Исправления и улучшения стабильности",
-  "en": "Version 2.1.1\n— Fixes and stability improvements",
-  "pl": "Wersja 2.1.1\n— Poprawki i ulepszenia stabilności"
- },
- "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.1.1/IB_Setup_2_1_1.exe"
+  "ru": "Версия 2.2.0\n— Исправления и улучшения стабильности",
+  "en": "Version 2.2.0\n— Fixes and stability improvements",
+  "pl": "Wersja 2.2.0\n— Poprawki i ulepszenia stabilności"
+ }
 }
