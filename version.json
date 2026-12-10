@@ -1,11 +1,11 @@
 {
- "version": "2.3.0",
- "file": "IB_Setup_2_3_0.exe",
- "sha256": "0ae04e443b159f4176b88f242509b5a89b23519d2d2e54d2db9f66f87a7684ee",
+ "version": "2.3.1",
+ "file": "IB_Setup_2_3_1.exe",
+ "sha256": "56864843895cdda9d69f7e963c33f0cdd89f9ae2f5505aa64b7b34ec426deb73",
  "changelog": {
-  "ru": "Версия 2.3.0\n— Исправления и улучшения стабильности",
-  "en": "Version 2.3.0\n— Fixes and stability improvements",
-  "pl": "Wersja 2.3.0\n— Poprawki i ulepszenia stabilności"
+  "ru": "Версия 2.3.1\n— Исправления и улучшения стабильности",
+  "en": "Version 2.3.1\n— Fixes and stability improvements",
+  "pl": "Wersja 2.3.1\n— Poprawki i ulepszenia stabilności"
  },
- "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.0/IB_Setup_2_3_0.exe"
+ "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.1/IB_Setup_2_3_1.exe"
 }
