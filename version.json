@@ -1,11 +1,11 @@
 {
- "version": "2.3.1",
- "file": "IB_Setup_2_3_1.exe",
- "sha256": "56864843895cdda9d69f7e963c33f0cdd89f9ae2f5505aa64b7b34ec426deb73",
+ "version": "2.3.2",
+ "file": "IB_Setup_2_3_2.exe",
+ "sha256": "9b8db5f6969b2cf7d353e0f2a8ba50f9cc5d3f19b2bc8605fb76ff8841a490c4",
  "changelog": {
-  "ru": "Версия 2.3.1\n— Исправления и улучшения стабильности",
-  "en": "Version 2.3.1\n— Fixes and stability improvements",
-  "pl": "Wersja 2.3.1\n— Poprawki i ulepszenia stabilności"
+  "ru": "Версия 2.3.2\n— Исправлены вкладки «Разгрузки» и «Загрузки»: после обновления фронтенда TMS модуль Anti-Content токена определяется автоматически\n— Исправлено падение таблицы разгрузок при повторяющемся коде машины от сервера",
+  "en": "Version 2.3.2\n— Fixed Unloads and Loads tabs: after TMS front-end update the Anti-Content token module is now auto-detected\n— Fixed unloads table crash on duplicate truck code from server",
+  "pl": "Wersja 2.3.2\n— Naprawiono zakładki Rozładunki i Załadunki: po aktualizacji frontendu TMS moduł tokenu Anti-Content jest wykrywany automatycznie\n— Naprawiono awarię tabeli rozładunków przy zduplikowanym kodzie ciężarówki z serwera"
  },
- "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.1/IB_Setup_2_3_1.exe"
+ "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.2/IB_Setup_2_3_2.exe"
 }
