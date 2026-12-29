@@ -1,11 +1,11 @@
 {
- "version": "2.3.2",
- "file": "IB_Setup_2_3_2.exe",
- "sha256": "9b8db5f6969b2cf7d353e0f2a8ba50f9cc5d3f19b2bc8605fb76ff8841a490c4",
+ "version": "2.3.3",
+ "file": "IB_Setup_2_3_3.exe",
+ "sha256": "9c182339de54ca743720e9cba21b0f1d6cb1f3644de8d70b2af4b92a38ed5907",
  "changelog": {
-  "ru": "Версия 2.3.2\n— Исправлены вкладки «Разгрузки» и «Загрузки»: после обновления фронтенда TMS модуль Anti-Content токена определяется автоматически\n— Исправлено падение таблицы разгрузок при повторяющемся коде машины от сервера",
-  "en": "Version 2.3.2\n— Fixed Unloads and Loads tabs: after TMS front-end update the Anti-Content token module is now auto-detected\n— Fixed unloads table crash on duplicate truck code from server",
-  "pl": "Wersja 2.3.2\n— Naprawiono zakładki Rozładunki i Załadunki: po aktualizacji frontendu TMS moduł tokenu Anti-Content jest wykrywany automatycznie\n— Naprawiono awarię tabeli rozładunków przy zduplikowanym kodzie ciężarówki z serwera"
+  "ru": "Версия 2.3.3\n— Исправлено автообновление: на нестабильной сети завершённое скачивание ошибочно считалось неудачным («проверка хеша не удалась»)",
+  "en": "Version 2.3.3\n— Fixed auto-update: on unstable networks a completed download was wrongly treated as failed (hash check failed)",
+  "pl": "Wersja 2.3.3\n— Naprawiono autoaktualizację: przy niestabilnej sieci ukończone pobieranie było błędnie uznawane za nieudane («błąd weryfikacji hasha»)"
  },
- "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.2/IB_Setup_2_3_2.exe"
+ "url": "https://github.com/mwv97f4mbb-star/tms-ib-updates/releases/download/v2.3.3/IB_Setup_2_3_3.exe"
 }
